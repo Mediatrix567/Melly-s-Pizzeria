@@ -1,0 +1,51 @@
+.App {
+  width:auto;
+  display:flex;
+  flex-direction: column;
+  font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body{
+  padding: 0;
+  margin: 0;
+}
+.container{
+  background: #fff;
+  padding:40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0,2);
+  width:350px;
+  text-align: center;
+  animation: fadeIn 1s ease;
+  margin:20px auto;
+}
+input {
+  width:90%;
+  padding: 12px;
+  margin:10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border 0.3s;
+}
+input:focus{
+  border-color: #ff6600;
+  outline: none;
+}
+button{
+  padding:12px 20px;
+  background: #ff6600;
+  border:none;
+  color:#fff;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  width:95%;
+  transition: scale(1.05);
+
+}
+
+@keyframes fadeIn{
+  from {opacity: 0; transform: translateY(-20px);}
+  to{opacity: 1; transform: translateY(0);}
+}

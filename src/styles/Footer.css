@@ -1,0 +1,53 @@
+/* src/styles/Footer.css */
+.footer {
+  width: 100%;
+  height: 200px;  /* ✅ Added px */
+  background-color: #121619;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 10px;
+}
+
+.socialMedia {
+  display: flex; 
+  gap: 20px;     
+  margin-bottom: 10px;
+}
+
+.socialMedia svg {
+  color: white;
+  margin: 20px;
+  font-size: 70px;
+  cursor: pointer;  
+  transition: all 0.3s ease;  
+}
+
+.socialMedia svg:hover {
+  color: #d32f2f;  
+  transform: scale(1.1);  
+}
+
+.footer p {
+  color: white;
+  margin: 0;
+  font-size: 16px;
+}
+
+/* ✅ Mobile Responsive */
+@media (max-width: 768px) {
+  .footer {
+    height: 150px;
+    padding-top: 5px;
+  }
+  
+  .socialMedia svg {
+    font-size: 50px;
+    margin: 10px;
+  }
+  
+  .footer p {
+    font-size: 14px;
+  }
+}
